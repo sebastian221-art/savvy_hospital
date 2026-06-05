@@ -1,0 +1,752 @@
+[01:47:16 p. m.] [GEN] ElevenLabs: sintetizando (351 chars)...
+[01:47:17 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:47:17 p. m.] [GEN] ElevenLabs: sintetizando (26 chars)...
+[01:47:17 p. m.] [GEN] ElevenLabs: sintetizando (36 chars)...
+[01:47:17 p. m.] [GEN] ElevenLabs: sintetizando (28 chars)...
+[01:47:17 p. m.] [GEN] ElevenLabs: sintetizando (22 chars)...
+[01:47:17 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:47:18 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:47:18 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:47:18 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:47:18 p. m.] [GEN] ElevenLabs: sintetizando (78 chars)...
+[01:47:18 p. m.] [GEN] ElevenLabs: sintetizando (36 chars)...
+[01:47:18 p. m.] [GEN] ElevenLabs: sintetizando (74 chars)...
+[01:47:18 p. m.] [GEN] ElevenLabs: sintetizando (65 chars)...
+[01:47:18 p. m.] [GEN] ElevenLabs: sintetizando (45 chars)...
+[01:47:18 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:47:18 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:47:18 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:47:18 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:47:18 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:47:19 p. m.] === SAVVY INICIADO ===
+[01:47:40 p. m.] [SUCCESS] Savvy llamando a +573112553835... ✓
+[01:47:40 p. m.] [INFO] Contesta el teléfono — Savvy te llamará en segundos
+[01:47:50 p. m.] ───────────────────────────────────────────────────────
+[01:47:50 p. m.] LLAMADA INICIADA — +573112553835
+[01:47:50 p. m.] ───────────────────────────────────────────────────────
+[01:47:50 p. m.] [NEUTRAL] Llamada entrante — +573112553835
+[01:47:50 p. m.] [INFO] Savvy: iniciando...
+[01:47:50 p. m.] [SAVVY] "Hola. Te damos la bienvenida al Hospital Regional de San Gil. Soy Savvy, tu asistente virtual. Antes"
+[01:47:50 p. m.] [CACHED] ElevenLabs: usando caché ✓
+[01:48:23 p. m.] [INFO] STT: "Quiero agendar la cita, por favor." · conf: 76%
+[01:48:23 p. m.] [STT 76%] "Quiero agendar la cita, por favor."
+[01:48:23 p. m.] [INFO] Intent: AGENDAR
+[01:48:23 p. m.] [INFO] Sin especialidad — preguntando antes de pedir datos
+[01:48:23 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:48:23 p. m.] [GROQ] Llamando API...
+[01:48:24 p. m.] [INFO] IA: Paciente inició agendamiento de cita sin especificar especialidad
+[01:48:24 p. m.] [GEN] ElevenLabs: sintetizando (56 chars)...
+[01:48:25 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:48:25 p. m.] [SAVVY] "¿Para qué especialidad o tipo de cita necesitas el turno?"
+[01:48:37 p. m.] [INFO] STT: "para cardiología, por favor" · conf: 89%
+[01:48:37 p. m.] [STT 89%] "para cardiología, por favor"
+[01:48:37 p. m.] [INFO] Intent: CONSULTA · Cardiología
+[01:48:37 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:48:37 p. m.] [GROQ] Llamando API...
+[01:48:38 p. m.] [SUCCESS] 📋 Especialidad: Cardiología ✓
+[01:48:38 p. m.] [INFO] IA: Paciente solicitó cardiología, se solicitan datos del paciente
+[01:48:38 p. m.] [GEN] ElevenLabs: sintetizando (87 chars)...
+[01:48:39 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:48:39 p. m.] [SAVVY] "¿Me das el nombre completo del paciente, número de cédula, EPS y teléfono de contacto?"
+[01:49:04 p. m.] [INFO] STT: "Valentina Duarte galvis, mi cédula es 1065 843368 mi eps es coosalud y mi contacto es tres once dos cincuenta y cinco treinta y ocho treinta y cinco" · conf: 77%
+[01:49:04 p. m.] [STT 77%] "Valentina Duarte galvis, mi cédula es 1065 843368 mi eps es coosalud y mi contacto es tres once dos cincuenta y cinco treinta y ocho treinta y cinco"
+[01:49:04 p. m.] [INFO] Intent: CONSULTA · Otorrinolaringología
+[01:49:04 p. m.] [INFO] STT norm: "Valentina Duarte galvis, mi cédula es 1065 843368 " → "Valentina Duarte galvis, mi cédula es uno cero sei"
+[01:49:04 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:49:04 p. m.] [GROQ] Llamando API...
+[01:49:05 p. m.] [INFO] 🧠 1065843368
+[01:49:05 p. m.] [INFO] 🧠 3112553835
+[01:49:05 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[01:49:05 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Galvis ✓
+[01:49:05 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[01:49:05 p. m.] [SUCCESS] 📋 Especialidad: Cardiología ✓
+[01:49:05 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[01:49:05 p. m.] [INFO] IA: Paciente proporcionó datos, se confirma cédula
+[01:49:05 p. m.] [GEN] ElevenLabs: sintetizando (144 chars)...
+[01:49:05 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[01:49:06 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:49:06 p. m.] [SAVVY] "Anotado, el nombre del paciente es Valentina Duarte Galvis y la cédula es uno cero seis cinco ocho c"
+[01:49:06 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[01:49:07 p. m.] [INFO] Portal Coosalud: autenticando...
+[01:49:07 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[01:49:07 p. m.] [SUCCESS] Coosalud: Cardiología autorizada ✓
+[01:49:08 p. m.] [INFO] Salud360: consultando agenda — Cardiología...
+[01:49:08 p. m.] [SUCCESS] Agenda: horarios disponibles ✓
+[01:49:09 p. m.] [SUCCESS] Cita agendada · Referencia HSG-2026-7644 ✓
+[01:49:23 p. m.] [INFO] STT: "Sí, correcto." · conf: 0%
+[01:49:23 p. m.] [STT 0%] "Sí, correcto."
+[01:49:23 p. m.] [INFO] Intent: CONSULTA
+[01:49:23 p. m.] [SUCCESS] Cédula confirmada automáticamente ✓
+[01:49:23 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:49:23 p. m.] [GROQ] Llamando API...
+[01:49:24 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[01:49:24 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Galvis ✓
+[01:49:24 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[01:49:24 p. m.] [SUCCESS] 📋 Especialidad: Cardiología ✓
+[01:49:24 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[01:49:24 p. m.] [INFO] IA: Paciente confirmó datos, se muestra disponibilidad
+[01:49:24 p. m.] [GEN] ElevenLabs: sintetizando (164 chars)...
+[01:49:24 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[01:49:24 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:49:25 p. m.] [SAVVY] "La disponibilidad para Cardiología es el jueves cuatro de junio a las nueve de la mañana o el vierne"
+[01:49:25 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[01:49:25 p. m.] [INFO] Portal Coosalud: autenticando...
+[01:49:26 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[01:49:26 p. m.] [SUCCESS] Coosalud: Cardiología autorizada ✓
+[01:49:26 p. m.] [INFO] Salud360: consultando agenda — Cardiología...
+[01:49:27 p. m.] [SUCCESS] Agenda: horarios disponibles ✓
+[01:49:28 p. m.] [SUCCESS] Cita agendada · Referencia HSG-2026-1267 ✓
+[01:49:42 p. m.] [INFO] STT: "viernes 5 de junio, por favor" · conf: 89%
+[01:49:42 p. m.] [STT 89%] "viernes 5 de junio, por favor"
+[01:49:42 p. m.] [INFO] Intent: CONSULTA
+[01:49:42 p. m.] [INFO] STT norm: "viernes 5 de junio, por favor" → "viernes cinco de junio, por favor"
+[01:49:42 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:49:42 p. m.] [GROQ] Llamando API...
+[01:49:43 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[01:49:43 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Galvis ✓
+[01:49:43 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[01:49:43 p. m.] [SUCCESS] 📋 Especialidad: Cardiología ✓
+[01:49:43 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[01:49:43 p. m.] [INFO] IA: Paciente agendó cita, se confirma y se pregunta si hay algo más
+[01:49:43 p. m.] [GEN] ElevenLabs: sintetizando (212 chars)...
+[01:49:43 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[01:49:44 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[01:49:44 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:49:44 p. m.] [SAVVY] "Listo, te confirmo Cardiología con Dr. Froilan Alberto Rincón el viernes cinco de junio a las dos de"
+[01:49:44 p. m.] [INFO] Portal Coosalud: autenticando...
+[01:49:45 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[01:49:45 p. m.] [SUCCESS] Coosalud: Cardiología autorizada ✓
+[01:49:46 p. m.] [INFO] Salud360: consultando agenda — Cardiología...
+[01:49:46 p. m.] [SUCCESS] Agenda: horarios disponibles ✓
+[01:49:47 p. m.] [SUCCESS] Cita agendada · Referencia HSG-2026-3319 ✓
+[01:50:08 p. m.] [INFO] STT: "Sí, me gustaría cancelar mi cita de Medicina general, por favor." · conf: 96%
+[01:50:08 p. m.] [STT 96%] "Sí, me gustaría cancelar mi cita de Medicina general, por favor."
+[01:50:08 p. m.] [INFO] Intent: AGENDAR · Medicina General
+[01:50:08 p. m.] [INFO] Disponibilidad: Medicina General · 3 slots
+[01:50:08 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:50:08 p. m.] [GROQ] Llamando API...
+[01:50:09 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[01:50:09 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Galvis ✓
+[01:50:09 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[01:50:09 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[01:50:09 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[01:50:09 p. m.] [INFO] IA: Paciente solicitó cancelar cita, se pide fecha y hora
+[01:50:09 p. m.] [GEN] ElevenLabs: sintetizando (63 chars)...
+[01:50:10 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[01:50:10 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:50:10 p. m.] [SAVVY] "¿Para qué fecha y a qué hora tienes la cita de Medicina General?"
+[01:50:10 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[01:50:11 p. m.] [INFO] Portal Coosalud: autenticando...
+[01:50:11 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[01:50:12 p. m.] [SUCCESS] Coosalud: Medicina General autorizada ✓
+[01:50:12 p. m.] [INFO] Salud360: procesando cancelación...
+[01:50:13 p. m.] [SUCCESS] Cita cancelada · cupo liberado ✓
+[01:50:23 p. m.] [INFO] STT: "La verdad no recuerdo bien. Tú puedes verificar, por favor." · conf: 96%
+[01:50:23 p. m.] [STT 96%] "La verdad no recuerdo bien. Tú puedes verificar, por favor."
+[01:50:23 p. m.] [INFO] Intent: CONSULTA
+[01:50:23 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:50:23 p. m.] [GROQ] Llamando API...
+[01:50:24 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[01:50:24 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Galvis ✓
+[01:50:24 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[01:50:24 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[01:50:24 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[01:50:24 p. m.] [INFO] IA: Paciente no recordaba fecha y hora, se verificó y se confirma
+[01:50:24 p. m.] [GEN] ElevenLabs: sintetizando (251 chars)...
+[01:50:25 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[01:50:25 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[01:50:25 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:50:25 p. m.] [SAVVY] "Verificando... Listo, tienes una cita de Medicina General con Dr. Diego Alejandro Gómez el martes si"
+[01:50:26 p. m.] [INFO] Portal Coosalud: autenticando...
+[01:50:26 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[01:50:26 p. m.] [SUCCESS] Coosalud: Medicina General autorizada ✓
+[01:50:27 p. m.] [INFO] Salud360: procesando cancelación...
+[01:50:27 p. m.] [SUCCESS] Cita cancelada · cupo liberado ✓
+[01:50:48 p. m.] [INFO] STT: "Sí, lo confirmo." · conf: 93%
+[01:50:48 p. m.] [STT 93%] "Sí, lo confirmo."
+[01:50:48 p. m.] [INFO] Intent: CONFIRMAR
+[01:50:48 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:50:48 p. m.] [GROQ] Llamando API...
+[01:50:49 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[01:50:49 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Galvis ✓
+[01:50:49 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[01:50:49 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[01:50:49 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[01:50:49 p. m.] [INFO] IA: Paciente confirmó cancelación, se canceló y se pregunta si hay algo más
+[01:50:49 p. m.] [GEN] ElevenLabs: sintetizando (153 chars)...
+[01:50:49 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[01:50:50 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:50:50 p. m.] [SAVVY] "Listo, tu cita de Medicina General del martes siete de junio a las nueve de la mañana ha sido cancel"
+[01:50:50 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[01:50:50 p. m.] [INFO] Portal Coosalud: autenticando...
+[01:50:51 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[01:50:51 p. m.] [SUCCESS] Coosalud: Medicina General autorizada ✓
+[01:50:51 p. m.] [INFO] Salud360: procesando cancelación...
+[01:50:52 p. m.] [SUCCESS] Cita cancelada · cupo liberado ✓
+[01:51:09 p. m.] [INFO] STT: "Me puedes ayudar a verificar para cuando tengo mi cita de odontología, por favor?" · conf: 0%
+[01:51:09 p. m.] [STT 0%] "Me puedes ayudar a verificar para cuando tengo mi cita de odontología, por favor?"
+[01:51:09 p. m.] [INFO] Intent: AGENDAR · Odontología
+[01:51:09 p. m.] [INFO] Disponibilidad: Odontología · 3 slots
+[01:51:09 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:51:09 p. m.] [GROQ] Llamando API...
+[01:51:11 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[01:51:11 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Galvis ✓
+[01:51:11 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[01:51:11 p. m.] [SUCCESS] 📋 Especialidad: Odontología ✓
+[01:51:11 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[01:51:11 p. m.] [INFO] IA: Paciente solicitó confirmar cita de odontología, se confirmó
+[01:51:11 p. m.] [GEN] ElevenLabs: sintetizando (213 chars)...
+[01:51:11 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[01:51:12 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[01:51:12 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:51:12 p. m.] [SAVVY] "Listo, efectivamente tienes una cita de Odontología con Dra. Martha Lucía Chávez el jueves cuatro de"
+[01:51:12 p. m.] [INFO] Portal Coosalud: autenticando...
+[01:51:13 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[01:51:13 p. m.] [SUCCESS] Coosalud: Odontología autorizada ✓
+[01:51:14 p. m.] [INFO] Salud360: localizando cita...
+[01:51:14 p. m.] [SUCCESS] Asistencia confirmada · HSG-2026-4778 ✓
+[01:51:35 p. m.] [INFO] STT: "Perfecto, muchas gracias." · conf: 94%
+[01:51:35 p. m.] [STT 94%] "Perfecto, muchas gracias."
+[01:51:35 p. m.] [INFO] Intent: CONSULTA
+[01:51:35 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:51:35 p. m.] [GROQ] Llamando API...
+[01:51:36 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[01:51:36 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Galvis ✓
+[01:51:36 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[01:51:36 p. m.] [SUCCESS] 📋 Especialidad: Odontología ✓
+[01:51:36 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[01:51:36 p. m.] [INFO] IA: Paciente agradeció y se despide
+[01:51:36 p. m.] [GEN] ElevenLabs: sintetizando (55 chars)...
+[01:51:36 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:51:36 p. m.] [SAVVY] "Te esperamos Valentina. Que tengas una excelente mañana"
+[01:51:36 p. m.] LLAMADA CALL_ENDED
+
+[01:53:16 p. m.] [AMBER] Admin: Medicina General → SIN CUPOS
+[01:53:33 p. m.] [SUCCESS] Savvy llamando a +573112553835... ✓
+[01:53:33 p. m.] [INFO] Contesta el teléfono — Savvy te llamará en segundos
+[01:53:38 p. m.] ───────────────────────────────────────────────────────
+[01:53:38 p. m.] LLAMADA INICIADA — +573112553835
+[01:53:38 p. m.] ───────────────────────────────────────────────────────
+[01:53:38 p. m.] [NEUTRAL] Llamada entrante — +573112553835
+[01:53:38 p. m.] [INFO] Savvy: iniciando...
+[01:53:38 p. m.] [SAVVY] "Hola. Te damos la bienvenida al Hospital Regional de San Gil. Soy Savvy, tu asistente virtual. Antes"
+[01:53:38 p. m.] [CACHED] ElevenLabs: usando caché ✓
+[01:54:11 p. m.] [INFO] STT: "Me gustaría agendar una cita para medicina general." · conf: 0%
+[01:54:11 p. m.] [STT 0%] "Me gustaría agendar una cita para medicina general."
+[01:54:11 p. m.] [INFO] Intent: AGENDAR · Medicina General
+[01:54:11 p. m.] [INFO] STT norm: "Me gustaría agendar una cita para medicina general" → "Me gustaría agendar uno cita para medicina general"
+[01:54:11 p. m.] [AMBER] Sin cupo detectado — activando ESPERA_PROMPT para Medicina General
+[01:54:11 p. m.] [AMBER] Usando ESPERA_PROMPT para Medicina General
+[01:54:11 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:54:11 p. m.] [GROQ] Llamando API...
+[01:54:11 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[01:54:11 p. m.] [INFO] IA: Paso 1: Informar no hay cupos y preguntar si quiere quedarse en lista de espera
+[01:54:11 p. m.] [GEN] ElevenLabs: sintetizando (162 chars)...
+[01:54:12 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:54:12 p. m.] [SAVVY] "Lo siento, actualmente no hay cupos disponibles para Medicina General. ¿Te gustaría quedar en nuestr"
+[01:54:29 p. m.] [INFO] STT: "Sí por favor" · conf: 93%
+[01:54:29 p. m.] [STT 93%] "Sí por favor"
+[01:54:29 p. m.] [INFO] Intent: CONSULTA
+[01:54:29 p. m.] [AMBER] Usando ESPERA_PROMPT para Medicina General
+[01:54:29 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:54:29 p. m.] [GROQ] Llamando API...
+[01:54:30 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[01:54:30 p. m.] [INFO] IA: Paso 2: Pedir datos para registro en lista de espera
+[01:54:30 p. m.] [GEN] ElevenLabs: sintetizando (112 chars)...
+[01:54:31 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:54:31 p. m.] [SAVVY] "Por favor, proporciona tu nombre completo, cédula y teléfono para que podamos registrarte en la list"
+[01:54:54 p. m.] [INFO] STT: "Valentina Duarte galvis, cédula diez seis cinco ocho cuatro tres tres seis ocho contacto tres once dos cinco cinco treinta y ocho treinta y cinco" · conf: 71%
+[01:54:54 p. m.] [STT 71%] "Valentina Duarte galvis, cédula diez seis cinco ocho cuatro tres tres seis ocho contacto tres once dos cinco cinco treinta y ocho treinta y cinco"
+[01:54:54 p. m.] [INFO] Intent: CONSULTA · Otorrinolaringología
+[01:54:54 p. m.] [INFO] STT norm: "Valentina Duarte galvis, cédula diez seis cinco oc" → "Valentina Duarte galvis, cédula uno cero seis cinc"
+[01:54:54 p. m.] [AMBER] Usando ESPERA_PROMPT para Medicina General
+[01:54:54 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:54:54 p. m.] [GROQ] Llamando API...
+[01:54:54 p. m.] [INFO] 🧠 1065843368
+[01:54:54 p. m.] [INFO] 🧠 3112553853
+[01:54:54 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[01:54:54 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Galvis ✓
+[01:54:54 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[01:54:54 p. m.] [SUCCESS] 📋 Teléfono: 3112553853 ✓
+[01:54:54 p. m.] [INFO] IA: Paso 3: Confirmar cédula
+[01:54:54 p. m.] [GEN] ElevenLabs: sintetizando (109 chars)...
+[01:54:55 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:54:55 p. m.] [SAVVY] "Te escuche el numero de cedula de Valentina uno cero seis cinco ocho cuatro tres tres seis ocho. Es "
+[01:55:09 p. m.] [INFO] STT: "Sí es correcto." · conf: 80%
+[01:55:09 p. m.] [STT 80%] "Sí es correcto."
+[01:55:09 p. m.] [INFO] Intent: CONSULTA
+[01:55:09 p. m.] [SUCCESS] Cédula confirmada automáticamente ✓
+[01:55:09 p. m.] [AMBER] Lista de espera: Valentina Duarte Galvis — Medicina General · posición 1
+[01:55:09 p. m.] [GEN] Doctora notificada automáticamente ✓
+[01:55:09 p. m.] [SUCCESS] Espera registrada: Medicina General · posición 1 ✓
+[01:55:09 p. m.] [SAVVY] "Listo Valentina, quedaste registrado en la posición número 1 de la lista de espera para Medicina Gen"
+[01:55:09 p. m.] [GEN] ElevenLabs: sintetizando (219 chars)...
+[01:55:10 p. m.] [SUCCESS] WhatsApp → +573154559242 ✓
+[01:55:10 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[01:55:10 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[01:55:11 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:55:32 p. m.] [INFO] STT: "" · conf: 0%
+[01:55:41 p. m.] [INFO] STT: "WhatsApp está bien." · conf: 91%
+[01:55:41 p. m.] [STT 91%] "WhatsApp está bien."
+[01:55:41 p. m.] [INFO] Intent: CONSULTA
+[01:55:41 p. m.] [SUCCESS] Post-espera: respondiendo en código ✓
+[01:55:41 p. m.] [SAVVY] "Perfecto. Te avisaremos por WhatsApp cuando se libere un cupo para Medicina General. ¿Hay algo más e"
+[01:55:41 p. m.] [GEN] ElevenLabs: sintetizando (120 chars)...
+[01:55:42 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:55:57 p. m.] [INFO] STT: "No, eso sería todo Muchísimas gracias." · conf: 79%
+[01:55:57 p. m.] [STT 79%] "No, eso sería todo Muchísimas gracias."
+[01:55:57 p. m.] [INFO] Intent: CONSULTA
+[01:55:57 p. m.] [SUCCESS] Post-espera: respondiendo en código ✓
+[01:55:57 p. m.] [SAVVY] "Te esperamos Valentina. Que tengas una excelente tarde."
+[01:55:57 p. m.] [GEN] ElevenLabs: sintetizando (55 chars)...
+[01:55:58 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[01:55:58 p. m.] LLAMADA CALL_ENDED
+
+[01:57:33 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:57:33 p. m.] [GROQ] Llamando API...
+[01:57:59 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:57:59 p. m.] [GROQ] Llamando API...
+[01:58:28 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:58:28 p. m.] [GROQ] Llamando API...
+[01:58:51 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:58:51 p. m.] [GROQ] Llamando API...
+[01:59:09 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:59:09 p. m.] [GROQ] Llamando API...
+[01:59:22 p. m.] [INFO] Groq · Llama 3: procesando...
+[01:59:22 p. m.] [GROQ] Llamando API...
+[01:59:27 p. m.] [AMBER] Demo: usando cita de ejemplo para recordatorio
+[01:59:27 p. m.] [INFO] Recordatorios: leyendo citas en Salud360...
+[01:59:27 p. m.] [SUCCESS] Salud360: 1 cita(s) encontrada(s) ✓
+[01:59:29 p. m.] [INFO] Enviando → Valentina Duarte Galvis...
+[01:59:29 p. m.] [SUCCESS] WhatsApp → +573112553835 ✓
+[01:59:29 p. m.] [SUCCESS] Recordatorio → Valentina Duarte Galvis · +573112553835 ✓
+[01:59:29 p. m.] [SUCCESS] Recordatorios: 1/1 enviados ✓
+[02:13:06 p. m.] [GEN] ElevenLabs: sintetizando (351 chars)...
+[02:13:07 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[02:13:07 p. m.] [GEN] ElevenLabs: sintetizando (26 chars)...
+[02:13:07 p. m.] [GEN] ElevenLabs: sintetizando (36 chars)...
+[02:13:07 p. m.] [GEN] ElevenLabs: sintetizando (28 chars)...
+[02:13:07 p. m.] [GEN] ElevenLabs: sintetizando (22 chars)...
+[02:13:08 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[02:13:08 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[02:13:08 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[02:13:08 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[02:13:08 p. m.] [GEN] ElevenLabs: sintetizando (78 chars)...
+[02:13:08 p. m.] [GEN] ElevenLabs: sintetizando (36 chars)...
+[02:13:08 p. m.] [GEN] ElevenLabs: sintetizando (74 chars)...
+[02:13:08 p. m.] [GEN] ElevenLabs: sintetizando (65 chars)...
+[02:13:08 p. m.] [GEN] ElevenLabs: sintetizando (45 chars)...
+[02:13:08 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[02:13:08 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[02:13:09 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[02:13:09 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[02:13:09 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[02:13:09 p. m.] === SAVVY INICIADO ===
+[03:50:01 p. m.] [GEN] ElevenLabs: sintetizando (351 chars)...
+[03:50:03 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:50:03 p. m.] [GEN] ElevenLabs: sintetizando (26 chars)...
+[03:50:03 p. m.] [GEN] ElevenLabs: sintetizando (36 chars)...
+[03:50:03 p. m.] [GEN] ElevenLabs: sintetizando (28 chars)...
+[03:50:03 p. m.] [GEN] ElevenLabs: sintetizando (22 chars)...
+[03:50:03 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:50:03 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:50:03 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:50:03 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:50:03 p. m.] [GEN] ElevenLabs: sintetizando (78 chars)...
+[03:50:03 p. m.] [GEN] ElevenLabs: sintetizando (36 chars)...
+[03:50:03 p. m.] [GEN] ElevenLabs: sintetizando (74 chars)...
+[03:50:03 p. m.] [GEN] ElevenLabs: sintetizando (65 chars)...
+[03:50:03 p. m.] [GEN] ElevenLabs: sintetizando (45 chars)...
+[03:50:04 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:50:04 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:50:04 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:50:04 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:50:04 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:50:04 p. m.] === SAVVY INICIADO ===
+[03:52:01 p. m.] [GEN] Doctor: mensaje recibido
+[03:52:01 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:52:01 p. m.] [GROQ] Llamando API...
+[03:52:01 p. m.] [SUCCESS] Doctor: agenda abierta para Cardiología · 50 cupos ✓
+[03:52:03 p. m.] [SUCCESS] WhatsApp → +573154559242 ✓
+[03:53:46 p. m.] [SUCCESS] Savvy llamando a +573112553835... ✓
+[03:53:46 p. m.] [INFO] Contesta el teléfono — Savvy te llamará en segundos
+[03:53:56 p. m.] ───────────────────────────────────────────────────────
+[03:53:56 p. m.] LLAMADA INICIADA — +573112553835
+[03:53:56 p. m.] ───────────────────────────────────────────────────────
+[03:53:56 p. m.] [NEUTRAL] Llamada entrante — +573112553835
+[03:53:56 p. m.] [INFO] Savvy: iniciando...
+[03:53:56 p. m.] [SAVVY] "Hola. Te damos la bienvenida al Hospital Regional de San Gil. Soy Savvy, tu asistente virtual. Antes"
+[03:53:56 p. m.] [CACHED] ElevenLabs: usando caché ✓
+[03:54:29 p. m.] [INFO] STT: "Hola Javi me gustaría agendar una cita, por favor" · conf: 96%
+[03:54:29 p. m.] [STT 96%] "Hola Javi me gustaría agendar una cita, por favor"
+[03:54:29 p. m.] [INFO] Intent: AGENDAR
+[03:54:29 p. m.] [INFO] STT norm: "Hola Javi me gustaría agendar una cita, por favor" → "Hola Javi me gustaría agendar uno cita, por favor"
+[03:54:29 p. m.] [INFO] Sin especialidad — preguntando antes de pedir datos
+[03:54:29 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:54:29 p. m.] [GROQ] Llamando API...
+[03:54:30 p. m.] [INFO] IA: Paciente inició agendamiento de cita sin especificar especialidad
+[03:54:30 p. m.] [GEN] ElevenLabs: sintetizando (56 chars)...
+[03:54:31 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:54:31 p. m.] [SAVVY] "¿Para qué especialidad o tipo de cita necesitas el turno?"
+[03:54:42 p. m.] [INFO] STT: "Me gustaría agendar una cita para cardiología, por favor." · conf: 0%
+[03:54:42 p. m.] [STT 0%] "Me gustaría agendar una cita para cardiología, por favor."
+[03:54:42 p. m.] [INFO] Intent: AGENDAR · Cardiología
+[03:54:42 p. m.] [INFO] STT norm: "Me gustaría agendar una cita para cardiología, por" → "Me gustaría agendar uno cita para cardiología, por"
+[03:54:42 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:54:42 p. m.] [GROQ] Llamando API...
+[03:54:43 p. m.] [SUCCESS] 📋 Especialidad: Cardiología ✓
+[03:54:43 p. m.] [INFO] IA: Paciente solicitó agendamiento de cita para Cardiología
+[03:54:43 p. m.] [GEN] ElevenLabs: sintetizando (87 chars)...
+[03:54:44 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:54:44 p. m.] [SAVVY] "¿Me das el nombre completo del paciente, número de cédula, EPS y teléfono de contacto?"
+[03:55:08 p. m.] [INFO] STT: "Valentina Duarte Gálvez mi cédula diez sesenta y cinco ocho cuatro tres tres seis ocho mi contacto tres once dos cincuenta y cinco treinta y ocho treinta y cinco y mi eps coosalud" · conf: 79%
+[03:55:08 p. m.] [STT 79%] "Valentina Duarte Gálvez mi cédula diez sesenta y cinco ocho cuatro tres tres seis ocho mi contacto tres once dos cincuenta y cinco treinta y ocho treinta y cinco y mi eps coosalud"
+[03:55:08 p. m.] [INFO] Intent: CONSULTA · Otorrinolaringología
+[03:55:08 p. m.] [INFO] STT norm: "Valentina Duarte Gálvez mi cédula diez sesenta y c" → "Valentina Duarte Gálvez mi cédula uno cero seis ci"
+[03:55:08 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:55:08 p. m.] [GROQ] Llamando API...
+[03:55:09 p. m.] [INFO] 🧠 1065843368
+[03:55:09 p. m.] [INFO] 🧠 3112553835
+[03:55:09 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:55:09 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:55:09 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:55:09 p. m.] [SUCCESS] 📋 Especialidad: Cardiología ✓
+[03:55:09 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:55:09 p. m.] [INFO] IA: Paciente proporcionó datos personales para agendamiento de cita
+[03:55:09 p. m.] [GEN] ElevenLabs: sintetizando (144 chars)...
+[03:55:10 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[03:55:10 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:55:10 p. m.] [SAVVY] "Anotado, el nombre del paciente es Valentina Duarte Gálvez y la cédula es uno cero seis cinco ocho c"
+[03:55:10 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[03:55:11 p. m.] [INFO] Portal Coosalud: autenticando...
+[03:55:11 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[03:55:11 p. m.] [SUCCESS] Coosalud: Cardiología autorizada ✓
+[03:55:12 p. m.] [INFO] Salud360: consultando agenda — Cardiología...
+[03:55:12 p. m.] [SUCCESS] Agenda: horarios disponibles ✓
+[03:55:13 p. m.] [SUCCESS] Cita agendada · Referencia HSG-2026-2407 ✓
+[03:55:27 p. m.] [INFO] STT: "Sí, correcto." · conf: 92%
+[03:55:27 p. m.] [STT 92%] "Sí, correcto."
+[03:55:27 p. m.] [INFO] Intent: CONSULTA
+[03:55:27 p. m.] [SUCCESS] Cédula confirmada automáticamente ✓
+[03:55:27 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:55:27 p. m.] [GROQ] Llamando API...
+[03:55:28 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:55:28 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:55:28 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:55:28 p. m.] [SUCCESS] 📋 Especialidad: Cardiología ✓
+[03:55:28 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:55:28 p. m.] [INFO] IA: Paciente confirmó datos y se muestra disponibilidad para Cardiología
+[03:55:28 p. m.] [GEN] ElevenLabs: sintetizando (182 chars)...
+[03:55:28 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[03:55:29 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:55:29 p. m.] [SAVVY] "Listo, te muestro la disponibilidad actual para Cardiología: martes cuatro de junio a las nueve de l"
+[03:55:29 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[03:55:29 p. m.] [INFO] Portal Coosalud: autenticando...
+[03:55:30 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[03:55:30 p. m.] [SUCCESS] Coosalud: Cardiología autorizada ✓
+[03:55:31 p. m.] [INFO] Salud360: consultando agenda — Cardiología...
+[03:55:31 p. m.] [SUCCESS] Agenda: horarios disponibles ✓
+[03:55:32 p. m.] [SUCCESS] Cita agendada · Referencia HSG-2026-5422 ✓
+[03:55:50 p. m.] [INFO] STT: "miércoles 5 de junio, por favor" · conf: 87%
+[03:55:50 p. m.] [STT 87%] "miércoles 5 de junio, por favor"
+[03:55:50 p. m.] [INFO] Intent: CONSULTA
+[03:55:50 p. m.] [INFO] STT norm: "miércoles 5 de junio, por favor" → "miércoles cinco de junio, por favor"
+[03:55:50 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:55:50 p. m.] [GROQ] Llamando API...
+[03:55:51 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:55:51 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:55:51 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:55:51 p. m.] [SUCCESS] 📋 Especialidad: Cardiología ✓
+[03:55:51 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:55:51 p. m.] [INFO] IA: Paciente agendó cita para Cardiología el miércoles cinco de junio
+[03:55:51 p. m.] [GEN] ElevenLabs: sintetizando (214 chars)...
+[03:55:51 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[03:55:52 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[03:55:52 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:55:52 p. m.] [SAVVY] "Listo, te confirmo Cardiología con Dr. Froilan Alberto Rincón el miércoles cinco de junio a las dos "
+[03:55:52 p. m.] [INFO] Portal Coosalud: autenticando...
+[03:55:53 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[03:55:53 p. m.] [SUCCESS] Coosalud: Cardiología autorizada ✓
+[03:55:53 p. m.] [INFO] Salud360: consultando agenda — Cardiología...
+[03:55:54 p. m.] [SUCCESS] Agenda: horarios disponibles ✓
+[03:55:55 p. m.] [SUCCESS] Cita agendada · Referencia HSG-2026-7022 ✓
+[03:56:16 p. m.] [INFO] STT: "Sí, sabe Me gustaría cancelar mi cita de Medicina general, por favor." · conf: 87%
+[03:56:16 p. m.] [STT 87%] "Sí, sabe Me gustaría cancelar mi cita de Medicina general, por favor."
+[03:56:16 p. m.] [INFO] Intent: AGENDAR · Medicina General
+[03:56:16 p. m.] [INFO] Disponibilidad: Medicina General · 3 slots
+[03:56:16 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:56:16 p. m.] [GROQ] Llamando API...
+[03:56:17 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:56:17 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:56:17 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:56:17 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[03:56:17 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:56:17 p. m.] [INFO] IA: Paciente solicitó cancelar cita de Medicina General
+[03:56:17 p. m.] [GEN] ElevenLabs: sintetizando (63 chars)...
+[03:56:17 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[03:56:17 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:56:17 p. m.] [SAVVY] "¿Para qué fecha y a qué hora tienes la cita de Medicina General?"
+[03:56:18 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[03:56:18 p. m.] [INFO] Portal Coosalud: autenticando...
+[03:56:19 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[03:56:19 p. m.] [SUCCESS] Coosalud: Medicina General autorizada ✓
+[03:56:19 p. m.] [INFO] Salud360: procesando cancelación...
+[03:56:20 p. m.] [SUCCESS] Cita cancelada · cupo liberado ✓
+[03:56:30 p. m.] [INFO] STT: "La tenía para el jueves a las creo tres de la tarde." · conf: 98%
+[03:56:30 p. m.] [STT 98%] "La tenía para el jueves a las creo tres de la tarde."
+[03:56:30 p. m.] [INFO] Intent: CONSULTA
+[03:56:30 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:56:30 p. m.] [GROQ] Llamando API...
+[03:56:31 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:56:31 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:56:31 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:56:31 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[03:56:31 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:56:31 p. m.] [INFO] IA: Paciente confirmó detalles de cita a cancelar
+[03:56:31 p. m.] [GEN] ElevenLabs: sintetizando (92 chars)...
+[03:56:31 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[03:56:32 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[03:56:32 p. m.] [INFO] Portal Coosalud: autenticando...
+[03:56:33 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:56:33 p. m.] [SAVVY] "¿Confirmas que deseas cancelar tu cita de Medicina General del jueves a las tres de la tarde?"
+[03:56:33 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[03:56:33 p. m.] [SUCCESS] Coosalud: Medicina General autorizada ✓
+[03:56:33 p. m.] [INFO] Salud360: procesando cancelación...
+[03:56:34 p. m.] [SUCCESS] Cita cancelada · cupo liberado ✓
+[03:56:45 p. m.] [INFO] STT: "lo confirmo" · conf: 89%
+[03:56:45 p. m.] [STT 89%] "lo confirmo"
+[03:56:45 p. m.] [INFO] Intent: CONFIRMAR
+[03:56:45 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:56:45 p. m.] [GROQ] Llamando API...
+[03:56:45 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:56:45 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:56:45 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:56:45 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[03:56:45 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:56:45 p. m.] [INFO] IA: Paciente canceló cita de Medicina General
+[03:56:45 p. m.] [GEN] ElevenLabs: sintetizando (136 chars)...
+[03:56:46 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[03:56:46 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:56:46 p. m.] [SAVVY] "Listo, tu cita de Medicina General del jueves a las tres de la tarde ha sido cancelada exitosamente."
+[03:56:46 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[03:56:47 p. m.] [INFO] Portal Coosalud: autenticando...
+[03:56:47 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[03:56:48 p. m.] [SUCCESS] Coosalud: Medicina General autorizada ✓
+[03:56:48 p. m.] [INFO] Salud360: procesando cancelación...
+[03:56:49 p. m.] [SUCCESS] Cita cancelada · cupo liberado ✓
+[03:57:05 p. m.] [INFO] STT: "Sí, sabe y me gustaría reagendar mi cita de odontología, por favor." · conf: 80%
+[03:57:05 p. m.] [STT 80%] "Sí, sabe y me gustaría reagendar mi cita de odontología, por favor."
+[03:57:05 p. m.] [INFO] Intent: AGENDAR · Odontología
+[03:57:05 p. m.] [INFO] Disponibilidad: Odontología · 3 slots
+[03:57:05 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:57:05 p. m.] [GROQ] Llamando API...
+[03:57:06 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:57:06 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:57:06 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:57:06 p. m.] [SUCCESS] 📋 Especialidad: Odontología ✓
+[03:57:06 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:57:06 p. m.] [INFO] IA: Paciente solicitó reagendar cita de Odontología
+[03:57:06 p. m.] [GEN] ElevenLabs: sintetizando (62 chars)...
+[03:57:06 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[03:57:06 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:57:06 p. m.] [SAVVY] "Para reagendar, ¿el mismo médico o cualquier médico disponible?"
+[03:57:07 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[03:57:07 p. m.] [INFO] Portal Coosalud: autenticando...
+[03:57:08 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[03:57:08 p. m.] [SUCCESS] Coosalud: Odontología autorizada ✓
+[03:57:08 p. m.] [INFO] Salud360: buscando disponibilidad alternativa...
+[03:57:09 p. m.] [SUCCESS] Cita reagendada · HSG-2026-4229 ✓
+[03:57:19 p. m.] [INFO] STT: "Creo que el mismo médico, por favor." · conf: 92%
+[03:57:19 p. m.] [STT 92%] "Creo que el mismo médico, por favor."
+[03:57:19 p. m.] [INFO] Intent: CONSULTA
+[03:57:19 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:57:19 p. m.] [GROQ] Llamando API...
+[03:57:20 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:57:20 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:57:20 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:57:20 p. m.] [SUCCESS] 📋 Especialidad: Odontología ✓
+[03:57:20 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:57:20 p. m.] [INFO] IA: Paciente eligió mismo médico para reagendar cita de Odontología
+[03:57:20 p. m.] [GEN] ElevenLabs: sintetizando (158 chars)...
+[03:57:21 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[03:57:21 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:57:21 p. m.] [SAVVY] "Te muestro la disponibilidad actual: martes cuatro de junio a las nueve de la mañana, miércoles cinc"
+[03:57:21 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[03:57:22 p. m.] [INFO] Portal Coosalud: autenticando...
+[03:57:22 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[03:57:23 p. m.] [SUCCESS] Coosalud: Odontología autorizada ✓
+[03:57:23 p. m.] [INFO] Salud360: buscando disponibilidad alternativa...
+[03:57:24 p. m.] [SUCCESS] Cita reagendada · HSG-2026-5261 ✓
+[03:57:39 p. m.] [INFO] STT: "martes, por favor" · conf: 0%
+[03:57:39 p. m.] [STT 0%] "martes, por favor"
+[03:57:39 p. m.] [INFO] Intent: CONSULTA
+[03:57:39 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:57:39 p. m.] [GROQ] Llamando API...
+[03:57:40 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:57:40 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:57:40 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:57:40 p. m.] [SUCCESS] 📋 Especialidad: Odontología ✓
+[03:57:40 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:57:40 p. m.] [INFO] IA: Paciente reagendó cita de Odontología
+[03:57:40 p. m.] [CACHED] Contexto reset — REAGENDAR completada ✓
+[03:57:40 p. m.] [SUCCESS] Cita real registrada: Valentina Duarte Gálvez · Odontología
+[03:57:40 p. m.] [GEN] ElevenLabs: sintetizando (263 chars)...
+[03:57:40 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[03:57:41 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[03:57:41 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:57:41 p. m.] [SAVVY] "Listo, te confirmo Odontología reagendada con Dra. Martha Lucía Chávez, martes cuatro de junio a las"
+[03:57:41 p. m.] [INFO] Portal Coosalud: autenticando...
+[03:57:42 p. m.] [SUCCESS] Coosalud: afiliación vigente · régimen contributivo ✓
+[03:57:42 p. m.] [SUCCESS] Coosalud: Odontología autorizada ✓
+[03:57:42 p. m.] [INFO] Salud360: buscando disponibilidad alternativa...
+[03:57:43 p. m.] [SUCCESS] Cita reagendada · HSG-2026-1956 ✓
+[03:58:10 p. m.] [INFO] STT: "Listo Xavi gracias." · conf: 62%
+[03:58:10 p. m.] [STT 62%] "Listo Xavi gracias."
+[03:58:10 p. m.] [INFO] Intent: CONSULTA
+[03:58:10 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:58:10 p. m.] [GROQ] Llamando API...
+[03:58:11 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:58:11 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:58:11 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:58:11 p. m.] [SUCCESS] 📋 Especialidad: Odontología ✓
+[03:58:11 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:58:11 p. m.] [INFO] IA: Paciente finalizó interacción
+[03:58:11 p. m.] [GEN] ElevenLabs: sintetizando (35 chars)...
+[03:58:12 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:58:12 p. m.] [SAVVY] "¿Hay algo más en que pueda ayudarte?"
+[03:58:22 p. m.] [INFO] STT: "No sabe eso sería todo, muchas gracias." · conf: 88%
+[03:58:22 p. m.] [STT 88%] "No sabe eso sería todo, muchas gracias."
+[03:58:22 p. m.] [INFO] Intent: CONSULTA
+[03:58:22 p. m.] [INFO] Groq · Llama 3: procesando...
+[03:58:22 p. m.] [GROQ] Llamando API...
+[03:58:23 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[03:58:23 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Gálvez ✓
+[03:58:23 p. m.] [SUCCESS] 📋 EPS: Coosalud ✓
+[03:58:23 p. m.] [SUCCESS] 📋 Especialidad: Odontología ✓
+[03:58:23 p. m.] [SUCCESS] 📋 Teléfono: 3112553835 ✓
+[03:58:23 p. m.] [INFO] IA: Paciente finalizó interacción, despedida
+[03:58:23 p. m.] [GEN] ElevenLabs: sintetizando (54 chars)...
+[03:58:24 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[03:58:24 p. m.] [SAVVY] "Te esperamos Valentina. Que tengas una excelente tarde"
+[03:58:24 p. m.] LLAMADA CALL_ENDED
+
+[03:59:50 p. m.] [AMBER] Admin: Medicina General → SIN CUPOS
+[04:00:04 p. m.] [SUCCESS] Savvy llamando a +573112553835... ✓
+[04:00:04 p. m.] [INFO] Contesta el teléfono — Savvy te llamará en segundos
+[04:00:13 p. m.] ───────────────────────────────────────────────────────
+[04:00:13 p. m.] LLAMADA INICIADA — +573112553835
+[04:00:13 p. m.] ───────────────────────────────────────────────────────
+[04:00:13 p. m.] [NEUTRAL] Llamada entrante — +573112553835
+[04:00:13 p. m.] [INFO] Savvy: iniciando...
+[04:00:13 p. m.] [SAVVY] "Hola. Te damos la bienvenida al Hospital Regional de San Gil. Soy Savvy, tu asistente virtual. Antes"
+[04:00:13 p. m.] [CACHED] ElevenLabs: usando caché ✓
+[04:00:47 p. m.] [INFO] STT: "Sabe y me gustaría agendar una cita para medicina general, por favor." · conf: 87%
+[04:00:47 p. m.] [STT 87%] "Sabe y me gustaría agendar una cita para medicina general, por favor."
+[04:00:47 p. m.] [INFO] Intent: AGENDAR · Medicina General
+[04:00:47 p. m.] [INFO] STT norm: "Sabe y me gustaría agendar una cita para medicina " → "Sabe y me gustaría agendar uno cita para medicina "
+[04:00:47 p. m.] [AMBER] Sin cupo detectado — activando ESPERA_PROMPT para Medicina General
+[04:00:47 p. m.] [AMBER] Usando ESPERA_PROMPT para Medicina General
+[04:00:47 p. m.] [INFO] Groq · Llama 3: procesando...
+[04:00:47 p. m.] [GROQ] Llamando API...
+[04:00:48 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[04:00:48 p. m.] [INFO] IA: Paso 1: Informar no hay cupos y preguntar sobre lista de espera
+[04:00:48 p. m.] [GEN] ElevenLabs: sintetizando (150 chars)...
+[04:00:49 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[04:00:49 p. m.] [SAVVY] "Lo siento, no hay cupos disponibles para Medicina General. ¿Te gustaría quedar en nuestra lista de e"
+[04:01:00 p. m.] [INFO] STT: "" · conf: 0%
+[04:01:00 p. m.] [AMBER] ⚠️ Llamada caída — +573112553835 — rellamando en 20s...
+[04:01:00 p. m.] LLAMADA CALL_DROPPED
+
+[04:01:21 p. m.] [SUCCESS] Savvy rellamó a +573112553835 ✓
+[04:01:27 p. m.] [SUCCESS] Datos paciente restaurados en rellamada ✓
+[04:01:27 p. m.] [INFO] Groq · Llama 3: procesando...
+[04:01:27 p. m.] [GROQ] Llamando API...
+[04:01:27 p. m.] [SAVVY] "Hola, te llamamos de regreso del Hospital Regional de San Gil, estabas intentando agendar una cita p"
+[04:01:27 p. m.] [SUCCESS] Rellamada con contexto ✓
+[04:01:27 p. m.] [GEN] ElevenLabs: sintetizando (283 chars)...
+[04:01:28 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[04:01:51 p. m.] [INFO] STT: "Sí por favor" · conf: 95%
+[04:01:51 p. m.] [STT 95%] "Sí por favor"
+[04:01:51 p. m.] [INFO] Intent: CONSULTA
+[04:01:51 p. m.] [AMBER] Usando ESPERA_PROMPT para Medicina General
+[04:01:51 p. m.] [INFO] Groq · Llama 3: procesando...
+[04:01:51 p. m.] [GROQ] Llamando API...
+[04:01:51 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[04:01:51 p. m.] [INFO] IA: Paso 2: Pedir datos para registro en lista de espera
+[04:01:51 p. m.] [GEN] ElevenLabs: sintetizando (112 chars)...
+[04:01:52 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[04:01:52 p. m.] [SAVVY] "Por favor, proporciona tu nombre completo, cédula y teléfono para que podamos registrarte en la list"
+[04:02:13 p. m.] [INFO] STT: "Valentina Duarte galvis, cédula diez sesenta y cinco ocho cuatro tres tres seis ocho número de contacto tres once dos cincuenta y cinco treinta y ocho treinta y cinco" · conf: 0%
+[04:02:13 p. m.] [STT 0%] "Valentina Duarte galvis, cédula diez sesenta y cinco ocho cuatro tres tres seis ocho número de contacto tres once dos cincuenta y cinco treinta y ocho treinta y cinco"
+[04:02:13 p. m.] [INFO] Intent: CONSULTA · Otorrinolaringología
+[04:02:13 p. m.] [INFO] STT norm: "Valentina Duarte galvis, cédula diez sesenta y cin" → "Valentina Duarte galvis, cédula uno cero seis cinc"
+[04:02:13 p. m.] [AMBER] Usando ESPERA_PROMPT para Medicina General
+[04:02:13 p. m.] [INFO] Groq · Llama 3: procesando...
+[04:02:13 p. m.] [GROQ] Llamando API...
+[04:02:13 p. m.] [INFO] 🧠 1065843368
+[04:02:13 p. m.] [INFO] 🧠 311255835
+[04:02:13 p. m.] [SUCCESS] 📋 Cédula: 1065843368 ✓
+[04:02:13 p. m.] [SUCCESS] 📋 Nombre: Valentina Duarte Galvis ✓
+[04:02:13 p. m.] [SUCCESS] 📋 Especialidad: Medicina General ✓
+[04:02:13 p. m.] [SUCCESS] 📋 Teléfono: 311255835 ✓
+[04:02:13 p. m.] [INFO] IA: Paso 3: Confirmar cédula
+[04:02:13 p. m.] [GEN] ElevenLabs: sintetizando (109 chars)...
+[04:02:14 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[04:02:14 p. m.] [SAVVY] "Te escuche el numero de cedula de Valentina uno cero seis cinco ocho cuatro tres tres seis ocho. Es "
+[04:02:28 p. m.] [INFO] STT: "Sí es correcto." · conf: 90%
+[04:02:28 p. m.] [STT 90%] "Sí es correcto."
+[04:02:28 p. m.] [INFO] Intent: CONSULTA
+[04:02:28 p. m.] [SUCCESS] Cédula confirmada automáticamente ✓
+[04:02:28 p. m.] [AMBER] Lista de espera: Valentina Duarte Galvis — Medicina General · posición 1
+[04:02:28 p. m.] [GEN] Doctora notificada automáticamente ✓
+[04:02:28 p. m.] [SUCCESS] Espera registrada: Medicina General · posición 1 ✓
+[04:02:28 p. m.] [SAVVY] "Listo Valentina, quedaste registrado en la posición número 1 de la lista de espera para Medicina Gen"
+[04:02:28 p. m.] [GEN] ElevenLabs: sintetizando (219 chars)...
+[04:02:28 p. m.] [INFO] Salud360: buscando cédula 1065843368...
+[04:02:28 p. m.] [SUCCESS] WhatsApp → +573154559242 ✓
+[04:02:29 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[04:02:29 p. m.] [SUCCESS] Salud360: paciente encontrado · historia activa ✓
+[04:02:49 p. m.] [INFO] STT: "por WhatsApp por favor" · conf: 0%
+[04:02:49 p. m.] [STT 0%] "por WhatsApp por favor"
+[04:02:49 p. m.] [INFO] Intent: CONSULTA
+[04:02:49 p. m.] [SUCCESS] Post-espera: respondiendo en código ✓
+[04:02:49 p. m.] [SAVVY] "Perfecto. Te avisaremos por WhatsApp cuando se libere un cupo para Medicina General. ¿Hay algo más e"
+[04:02:49 p. m.] [GEN] ElevenLabs: sintetizando (120 chars)...
+[04:02:50 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[04:03:06 p. m.] [INFO] STT: "no sabi Por el momento no, Gracias" · conf: 85%
+[04:03:06 p. m.] [STT 85%] "no sabi Por el momento no, Gracias"
+[04:03:06 p. m.] [INFO] Intent: CONSULTA · Otorrinolaringología
+[04:03:06 p. m.] [SUCCESS] Post-espera: respondiendo en código ✓
+[04:03:06 p. m.] [SAVVY] "¿Hay algo más en que pueda ayudarte?"
+[04:03:06 p. m.] [CACHED] ElevenLabs: usando caché ✓
+[04:03:19 p. m.] [INFO] STT: "No Fabi Muchas gracias." · conf: 90%
+[04:03:19 p. m.] [STT 90%] "No Fabi Muchas gracias."
+[04:03:19 p. m.] [INFO] Intent: CONSULTA
+[04:03:19 p. m.] [SUCCESS] Post-espera: respondiendo en código ✓
+[04:03:19 p. m.] [SAVVY] "Te esperamos Valentina. Que tengas una excelente tarde."
+[04:03:19 p. m.] [GEN] ElevenLabs: sintetizando (55 chars)...
+[04:03:19 p. m.] [SUCCESS] ElevenLabs: voz lista ✓
+[04:03:19 p. m.] LLAMADA CALL_ENDED
+
+[04:05:14 p. m.] [INFO] Groq · Llama 3: procesando...
+[04:05:14 p. m.] [GROQ] Llamando API...
+[04:05:52 p. m.] [INFO] Groq · Llama 3: procesando...
+[04:05:52 p. m.] [GROQ] Llamando API...
+[04:06:02 p. m.] [INFO] Groq · Llama 3: procesando...
+[04:06:02 p. m.] [GROQ] Llamando API...
+[04:07:23 p. m.] [INFO] Groq · Llama 3: procesando...
+[04:07:23 p. m.] [GROQ] Llamando API...
+[04:18:34 p. m.] [SUCCESS] WhatsApp → +573154559242 ✓
+[04:18:34 p. m.] [GEN] Doctor notificado · Medicina General
+[04:20:00 p. m.] [INFO] Recordatorios: leyendo citas en Salud360...
+[04:20:01 p. m.] [SUCCESS] Salud360: 1 cita(s) encontrada(s) ✓
+[04:20:02 p. m.] [INFO] Enviando → Valentina Duarte Gálvez...
+[04:20:02 p. m.] [SUCCESS] WhatsApp → 3112553835 ✓
+[04:20:02 p. m.] [SUCCESS] Recordatorio → Valentina Duarte Gálvez · 3112553835 ✓
+[04:20:02 p. m.] [SUCCESS] Recordatorios: 1/1 enviados ✓
+[04:22:04 p. m.] [INFO] Recordatorios: leyendo citas en Salud360...
+[04:22:05 p. m.] [SUCCESS] Salud360: 1 cita(s) encontrada(s) ✓
+[04:22:06 p. m.] [INFO] Enviando → Valentina Duarte Gálvez...
+[04:22:06 p. m.] [SUCCESS] WhatsApp → 3112553835 ✓
+[04:22:06 p. m.] [SUCCESS] Recordatorio → Valentina Duarte Gálvez · 3112553835 ✓
+[04:22:06 p. m.] [SUCCESS] Recordatorios: 1/1 enviados ✓

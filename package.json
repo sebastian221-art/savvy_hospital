@@ -1,0 +1,21 @@
+{
+  "name": "demo-bot-hospital",
+  "version": "1.0.0",
+  "description": "Agente Virtual IA - Hospital Regional de San Gil",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "express": "^4.18.0",
+    "form-data": "^4.0.5",
+    "twilio": "^4.20.0",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
